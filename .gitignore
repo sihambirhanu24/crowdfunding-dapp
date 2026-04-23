@@ -1,0 +1,11 @@
+# Foundry build files
+out/
+cache/
+broadcast/
+
+# Environment variables
+.env
+
+# OS / editor junk
+.DS_Store
+node_modules/
